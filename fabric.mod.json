@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "realtrees",
+  "version": "${version}",
+  "name": "Realistyczne Drzewa",
+  "description": "Realistyczne drzewa: gałęzie, korzenie, różne kształty, jabłka na dębach, kakao w dżungli, fizyka padających drzew, kora, huby i dziuple wiewiórek. By CreatorS.",
+  "authors": ["CreatorS"],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/realtrees/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["pl.creators.realtrees.RealTrees"],
+    "client": ["pl.creators.realtrees.RealTreesClient"]
+  },
+  "mixins": ["realtrees.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

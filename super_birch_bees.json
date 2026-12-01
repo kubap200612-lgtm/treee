@@ -1,0 +1,7 @@
+{
+  "type": "realtrees:realistic_tree",
+  "config": {
+    "species": "super_birch",
+    "bees": 1.0
+  }
+}

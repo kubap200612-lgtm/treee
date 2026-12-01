@@ -1,0 +1,7 @@
+{
+  "type": "realtrees:realistic_tree",
+  "config": {
+    "species": "oak",
+    "bees": 0.05
+  }
+}

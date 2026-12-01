@@ -1,0 +1,21 @@
+{
+  "block.realtrees.bark_block": "Blok kory",
+  "item.realtrees.bark_block": "Blok kory",
+  "block.realtrees.mossy_bark_block": "Omszała kora",
+  "item.realtrees.mossy_bark_block": "Omszała kora",
+  "block.realtrees.oak_hollow": "Dębowa dziupla wiewiórki",
+  "item.realtrees.oak_hollow": "Dębowa dziupla wiewiórki",
+  "block.realtrees.birch_hollow": "Brzozowa dziupla wiewiórki",
+  "item.realtrees.birch_hollow": "Brzozowa dziupla wiewiórki",
+  "block.realtrees.spruce_hollow": "Świerkowa dziupla wiewiórki",
+  "item.realtrees.spruce_hollow": "Świerkowa dziupla wiewiórki",
+  "block.realtrees.bracket_fungus": "Huba",
+  "item.realtrees.bracket_fungus": "Huba",
+  "block.realtrees.apple_fruit": "Jabłko na drzewie",
+  "item.realtrees.apple_fruit": "Jabłko na drzewie",
+  "item.realtrees.bark": "Kawałek kory",
+  "item.realtrees.acorn": "Żołądź",
+  "item.realtrees.hazelnut": "Orzech laskowy",
+  "itemGroup.realtrees": "Realistyczne Drzewa",
+  "gamerule.realTreesFalling": "Przewracanie się ściętych drzew"
+}

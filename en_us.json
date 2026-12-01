@@ -1,0 +1,21 @@
+{
+  "block.realtrees.bark_block": "Bark Block",
+  "item.realtrees.bark_block": "Bark Block",
+  "block.realtrees.mossy_bark_block": "Mossy Bark",
+  "item.realtrees.mossy_bark_block": "Mossy Bark",
+  "block.realtrees.oak_hollow": "Oak Squirrel Hollow",
+  "item.realtrees.oak_hollow": "Oak Squirrel Hollow",
+  "block.realtrees.birch_hollow": "Birch Squirrel Hollow",
+  "item.realtrees.birch_hollow": "Birch Squirrel Hollow",
+  "block.realtrees.spruce_hollow": "Spruce Squirrel Hollow",
+  "item.realtrees.spruce_hollow": "Spruce Squirrel Hollow",
+  "block.realtrees.bracket_fungus": "Bracket Fungus",
+  "item.realtrees.bracket_fungus": "Bracket Fungus",
+  "block.realtrees.apple_fruit": "Growing Apple",
+  "item.realtrees.apple_fruit": "Growing Apple",
+  "item.realtrees.bark": "Bark",
+  "item.realtrees.acorn": "Acorn",
+  "item.realtrees.hazelnut": "Hazelnut",
+  "itemGroup.realtrees": "Realistic Trees",
+  "gamerule.realTreesFalling": "Cut trees fall over"
+}
