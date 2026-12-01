@@ -1,7 +1,15 @@
 {
-  "variants": {
-    "": {
-      "model": "realtrees:block/mossy_bark_block"
-    }
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "realtrees:bark_block",
+    [
+      "minecraft:vine",
+      "minecraft:moss_block"
+    ]
+  ],
+  "result": {
+    "id": "realtrees:mossy_bark_block",
+    "count": 1
   }
 }

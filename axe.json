@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "realtrees:bark_block",
+    "realtrees:mossy_bark_block",
+    "realtrees:oak_hollow",
+    "realtrees:birch_hollow",
+    "realtrees:spruce_hollow",
+    "realtrees:bracket_fungus"
+  ]
+}

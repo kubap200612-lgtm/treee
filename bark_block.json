@@ -1,7 +1,15 @@
 {
-  "variants": {
-    "": {
-      "model": "realtrees:block/bark_block"
-    }
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "realtrees:bark"
+  },
+  "result": {
+    "id": "realtrees:bark_block",
+    "count": 1
   }
 }

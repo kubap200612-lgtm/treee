@@ -1,13 +1,24 @@
 {
-  "variants": {
-    "age=0": {
-      "model": "realtrees:block/apple_fruit_stage0"
-    },
-    "age=1": {
-      "model": "realtrees:block/apple_fruit_stage1"
-    },
-    "age=2": {
-      "model": "realtrees:block/apple_fruit_stage2"
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:apple"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:block_state_property",
+          "block": "realtrees:apple_fruit",
+          "properties": {
+            "age": "2"
+          }
+        }
+      ]
     }
-  }
+  ]
 }
